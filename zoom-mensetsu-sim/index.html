@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoom面接シミュレーション｜留学生の就職面接れんしゅう</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">🎥</span>
+      <div>
+        <h1>Zoom面接シミュレーション</h1>
+        <p class="sub"><ruby>留学生<rt>りゅうがくせい</rt></ruby>の<ruby>就職<rt>しゅうしょく</rt></ruby><ruby>面接<rt>めんせつ</rt></ruby>れんしゅう <span class="en">Job interview practice on Zoom</span></p>
+      </div>
+    </div>
+    <div class="toggles" role="group" aria-label="ひょうじ">
+      <label class="switch"><input type="checkbox" id="t-furi" checked><span class="knob"></span><span class="lbl">ふりがな</span></label>
+      <label class="switch"><input type="checkbox" id="t-en" checked><span class="knob"></span><span class="lbl">English</span></label>
+    </div>
+  </div>
+  <nav class="wrap tabs" role="tablist">
+    <button class="tab" role="tab" data-view="list" id="tab-list">📖 <ruby>一覧<rt>いちらん</rt></ruby>で<ruby>学<rt>まな</rt></ruby>ぶ</button>
+    <button class="tab" role="tab" data-view="sim" id="tab-sim">🎥 <ruby>面接<rt>めんせつ</rt></ruby>シミュレーション</button>
+    <button class="tab" role="tab" data-view="manner" id="tab-manner">✅ Zoomマナー</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="view-list" class="view" hidden></section>
+  <section id="view-sim" class="view" hidden></section>
+  <section id="view-manner" class="view" hidden></section>
+</main>
+
+<footer class="site-footer wrap">
+  <p>日本ウエルネスAI・IT・保育専門学校　<ruby>就職<rt>しゅうしょく</rt></ruby>サポート　<ruby>授業用<rt>じゅぎょうよう</rt></ruby>れんしゅうアプリ</p>
+  <p class="en">The recordings stay only in your own browser. Nothing is sent to a server.</p>
+</footer>
+
+<noscript><p style="padding:2em">このアプリは JavaScript が必要です。 This app needs JavaScript.</p></noscript>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
